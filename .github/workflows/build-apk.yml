@@ -6,6 +6,10 @@ on:
   pull_request:
   workflow_dispatch:
 
+# Para publicar la release con los APK.
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -53,10 +57,41 @@ jobs:
           fi
           echo "Sin permiso de Internet ✓"
 
+      - name: Renombrar APK con la versión
+        run: |
+          VERSION=$(grep -oP 'versionName = "\K[^"]+' app/build.gradle.kts)
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          mkdir -p dist
+          cp app/build/outputs/apk/release/app-release.apk "dist/polyznasilovante-$VERSION.apk"
+          cp app/build/outputs/apk/debug/app-debug.apk "dist/polyznasilovante-$VERSION-debug.apk"
+          ls -la dist
+
       - uses: actions/upload-artifact@v4
         with:
           name: polyznasilovante-apk
-          path: app/build/outputs/apk/**/*.apk
+          path: dist/*.apk
+
+      # En cada push a main se publica (o actualiza) la release v<versión> con los APK descargables.
+      - name: Publicar release
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v$VERSION"
+          NOTES="Teclado multilingüe Polyznasilovante $VERSION (commit ${GITHUB_SHA::7}).
+
+          **Instalar:** descarga \`polyznasilovante-$VERSION.apk\`, ábrelo en el móvil (permite «instalar apps desconocidas» si te lo pide), abre la app y sigue los dos pasos para activar el teclado.
+
+          - \`polyznasilovante-$VERSION.apk\`: versión optimizada (R8), la recomendada.
+          - \`polyznasilovante-$VERSION-debug.apk\`: versión de depuración.
+
+          Requiere Android 8.0 o superior. Sin permiso de Internet."
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            gh release upload "$TAG" dist/*.apk --clobber
+            gh release edit "$TAG" --notes "$NOTES"
+          else
+            gh release create "$TAG" dist/*.apk --title "Polyznasilovante $VERSION" --notes "$NOTES" --target "$GITHUB_SHA"
+          fi
 
       - uses: actions/upload-artifact@v4
         if: failure()
