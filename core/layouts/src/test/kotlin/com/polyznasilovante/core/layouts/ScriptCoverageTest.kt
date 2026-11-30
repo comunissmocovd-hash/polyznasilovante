@@ -83,7 +83,10 @@ class ScriptCoverageTest {
     @Test
     fun everyCodePointIsAssigned() {
         for (id in letterLayouts + "numbers") {
-            val undefined = load(id).codePoints().filterNot { Character.isDefined(it) }
+            // Si la JVM es más antigua que algún bloque (p. ej. JDK 17 = Unicode 13), ese bloque no se puede comprobar aquí.
+            val undefined = load(id).codePoints()
+                .filter { Character.UnicodeBlock.of(it) != null }
+                .filterNot { Character.isDefined(it) }
             assertTrue("$id tiene puntos de código sin asignar: ${undefined.map { Integer.toHexString(it) }}", undefined.isEmpty())
         }
     }
