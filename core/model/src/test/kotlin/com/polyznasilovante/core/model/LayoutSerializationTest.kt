@@ -97,6 +97,11 @@ class LayoutSerializationTest {
         // Griego: sigma final no tiene mayúscula propia, uppercase() da Σ (misma longitud).
         assertEquals("Σ", CharKey(text = "ς").resolveText(ShiftState.ONCE, Script.GREEK))
         assertNull(CharKey(text = "x").resolveHint())
+
+        // Dígrafos abjasios: Mayús de una vez → «Гә»; Bloq Mayús → «ГӘ».
+        val ghe = CharKey(text = "г", popup = listOf("ӷ", "гә"))
+        assertEquals(listOf("Ӷ", "Гә"), ghe.resolvePopup(ShiftState.ONCE, Script.CYRILLIC))
+        assertEquals(listOf("Ӷ", "ГӘ"), ghe.resolvePopup(ShiftState.LOCKED, Script.CYRILLIC))
     }
 
     @Test

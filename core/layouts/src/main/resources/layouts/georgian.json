@@ -128,10 +128,6 @@
   {
    "keys": [
     {
-     "type": "spacer",
-     "width": 0.5
-    },
-    {
      "type": "char",
      "text": "ა",
      "shifted": "Ა",
@@ -225,8 +221,15 @@
      ]
     },
     {
-     "type": "spacer",
-     "width": 0.5
+     "type": "char",
+     "text": "ჿ",
+     "shifted": "Ჿ",
+     "popup": [
+      "ჼ",
+      "ჽ",
+      "ჾ",
+      "჻"
+     ]
     }
    ]
   },

@@ -137,13 +137,24 @@ fun CharKey.resolveLabel(shift: ShiftState, script: Script?): String = when {
     else -> label ?: resolveText(shift, script)
 }
 
-/** Variantes de la pulsación larga, con Mayús aplicada cuando procede. */
+/**
+ * Variantes de la pulsación larga, con Mayús aplicada cuando procede.
+ * En las de varias letras (dígrafos como «гә»), Mayús de una vez solo pone en mayúscula la primera
+ * («Гә», inicio de frase) y Bloq Mayús todas («ГӘ»).
+ */
 fun CharKey.resolvePopup(shift: ShiftState, script: Script?): List<String> {
     if (!shift.isActive || script?.hasCase != true) return popup
     return popup.map { variant ->
-        val upper = variant.uppercase()
-        if (upper.codePointCount(0, upper.length) == variant.codePointCount(0, variant.length)) upper else variant
+        val cased = if (shift == ShiftState.LOCKED) variant.uppercase() else variant.capitalizeFirstCodePoint()
+        if (cased.codePointCount(0, cased.length) == variant.codePointCount(0, variant.length)) cased else variant
     }.distinct()
+}
+
+private fun String.capitalizeFirstCodePoint(): String {
+    if (isEmpty()) return this
+    val first = codePointAt(0)
+    val head = String(Character.toChars(first)).uppercase()
+    return head + substring(Character.charCount(first))
 }
 
 /** Rótulo pequeño de la esquina, o `null` si no hay. */
