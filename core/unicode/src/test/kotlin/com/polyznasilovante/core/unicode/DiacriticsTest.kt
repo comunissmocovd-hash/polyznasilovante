@@ -41,7 +41,7 @@ class DiacriticsTest {
 
     @Test
     fun favoritesExistInCatalog() {
-        for (script in Script.polyglotMembers) {
+        for (script in Script.polyglotMembers + Script.ARABIC) {
             val missing = DiacriticComposer.favoritesFor(script).filter { catalog.find(it) == null }
             assertTrue("$script: ${missing.map { Integer.toHexString(it.codePointAt(0)) }}", missing.isEmpty())
         }
@@ -86,5 +86,19 @@ class DiacriticsTest {
         assertEquals("ẹ", DiacriticComposer.removeLastMark("ẹ́", true)?.insert)
         assertNull(DiacriticComposer.removeLastMark("abc", true))
         assertNull(DiacriticComposer.removeLastMark("", true))
+    }
+
+    @Test
+    fun arabicMarksIncludingCaronAndCircumflex() {
+        val caron = catalog.find("\u065A")!!
+        val circumflex = catalog.find("\u065B")!!
+        assertEquals(MarkSection.ARABIC, caron.section)
+        assertEquals("ARABIC VOWEL SIGN INVERTED SMALL V ABOVE", circumflex.name)
+        // Las marcas árabes se muestran sobre tatweel, no sobre el círculo punteado.
+        assertEquals("\u0640\u065A", caron.display)
+        assertEquals("◌\u0301", DiacriticComposer.displayOf("\u0301"))
+        assertTrue(catalog.bySection.getValue(MarkSection.ARABIC).size > 100)
+        // Se combinan con la letra anterior como cualquier marca.
+        assertEquals("ب\u065A", DiacriticComposer.applyAfter("ب", "\u065A", normalize = true).insert)
     }
 }

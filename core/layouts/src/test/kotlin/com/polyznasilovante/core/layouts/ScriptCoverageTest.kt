@@ -118,5 +118,18 @@ class ScriptCoverageTest {
         val arabicShifted = load("arabic").rows.flatMap { it.keys }.filterIsInstance<CharKey>().mapNotNull { it.shifted }
         val harakat = 0x064B..0x0655
         assertTrue(arabicShifted.count { it.codePointAt(0) in harakat } >= 10)
+        // Carón (v pequeña) y circunflejo (v invertida) árabes en la capa de Mayús.
+        assertTrue("\u065A" in arabicShifted && "\u065B" in arabicShifted)
+    }
+
+    @Test
+    fun everyCyrillicLowercaseLetterIsReachable() {
+        // Regresión: la ҩ abjasia (U+04A9) faltaba. Toda minúscula de Cyrillic (U+0400–04FF)
+        // y Cyrillic Supplement (U+0500–052F) debe estar en alguna tecla o variante.
+        val present = load("cyrillic").codePoints()
+        val missing = (0x0400..0x052F).filter { cp ->
+            Character.getType(cp) == Character.LOWERCASE_LETTER.toInt() && cp !in present
+        }
+        assertTrue("Faltan: ${missing.map { String(Character.toChars(it)) }}", missing.isEmpty())
     }
 }

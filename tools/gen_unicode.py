@@ -17,6 +17,13 @@ BLOCKS = [
     ("CYRILLIC", 0x0483, 0x0489),
     ("CYRILLIC_EXTENDED_A", 0x2DE0, 0x2DFF),
     ("CYRILLIC_EXTENDED_B", 0xA66F, 0xA69F),
+    # Marcas árabes: harakat, signos coránicos, marcas para otras lenguas (Kurdo, Pastún, Sindhi…).
+    ("ARABIC", 0x0610, 0x061A),
+    ("ARABIC", 0x064B, 0x065F),
+    ("ARABIC", 0x0670, 0x0670),
+    ("ARABIC", 0x06D6, 0x06ED),
+    ("ARABIC_EXTENDED_B", 0x0898, 0x089F),
+    ("ARABIC_EXTENDED_A", 0x08CA, 0x08FF),
 ]
 
 ABOVE = {230, 232, 228, 216, 214, 199}
@@ -25,6 +32,8 @@ DOUBLE = {233, 234}
 
 
 def section(cp, block, ccc, name):
+    if block.startswith("ARABIC"):
+        return "ARABIC"
     if block.startswith("CYRILLIC"):
         return "CYRILLIC"
     if ccc in DOUBLE or "DOUBLE" in name or block == "COMBINING_HALF_MARKS":

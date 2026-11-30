@@ -248,8 +248,11 @@ class KeyboardControllerTest {
         assertTrue(panel.catalog.marks.size > 250)
         assertEquals(listOf("\u0303"), panel.recents)
 
-        // Árabe no admite la barra.
+        // El árabe tiene su propia barra (harakat, carón ٚ y circunflejo ٛ árabes); hebreo y hangul no tienen barra.
         controller.onTabSelected(KeyboardTab.ARABIC)
+        val arabicStrip = controller.uiState.value.diacriticStrip
+        assertTrue("\u065A" in arabicStrip && "\u065B" in arabicStrip && "\u064E" in arabicStrip)
+        controller.onTabSelected(KeyboardTab.HEBREW)
         assertTrue(controller.uiState.value.diacriticStrip.isEmpty())
 
         controller.onAction(KeyAction.DEAD_KEY_TOGGLE)

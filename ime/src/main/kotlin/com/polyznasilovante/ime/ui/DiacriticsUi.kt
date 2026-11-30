@@ -47,6 +47,7 @@ import com.polyznasilovante.core.model.settings.DiacriticMode
 import com.polyznasilovante.core.model.settings.KeyboardSettings
 import com.polyznasilovante.core.model.tab.KeyboardTab
 import com.polyznasilovante.core.unicode.CombiningMark
+import com.polyznasilovante.core.unicode.DiacriticComposer
 import com.polyznasilovante.core.unicode.MarkSection
 import com.polyznasilovante.ime.engine.EnterAction
 
@@ -127,7 +128,7 @@ fun DiacriticStrip(
         ) {
             items(marks, key = { it }) { mark ->
                 Chip(
-                    text = DOTTED_CIRCLE + mark,
+                    text = DiacriticComposer.displayOf(mark),
                     selected = mark in pending,
                     description = "Diacrítico U+" + Integer.toHexString(mark.codePointAt(0)).uppercase().padStart(4, '0'),
                     onClick = {

@@ -26,7 +26,7 @@ enum class Script(
     GREEK("Grek", TextDirection.LTR, hasCase = true, acceptsDiacritics = true, inPolyglot = true, nativeName = "Ελληνικά"),
     CYRILLIC("Cyrl", TextDirection.LTR, hasCase = true, acceptsDiacritics = true, inPolyglot = true, nativeName = "Кириллица"),
     GEORGIAN("Geor", TextDirection.LTR, hasCase = true, acceptsDiacritics = true, inPolyglot = true, nativeName = "მხედრული"),
-    ARABIC("Arab", TextDirection.RTL, hasCase = false, acceptsDiacritics = false, inPolyglot = false, nativeName = "العربية"),
+    ARABIC("Arab", TextDirection.RTL, hasCase = false, acceptsDiacritics = true, inPolyglot = false, nativeName = "العربية"),
     HEBREW("Hebr", TextDirection.RTL, hasCase = false, acceptsDiacritics = false, inPolyglot = false, nativeName = "עברית"),
     HANGUL("Hang", TextDirection.LTR, hasCase = false, acceptsDiacritics = false, inPolyglot = false, nativeName = "한글 자모"),
     ;

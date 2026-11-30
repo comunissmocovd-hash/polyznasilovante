@@ -81,8 +81,20 @@ object DiacriticComposer {
         "̔" to "῾", "ͅ" to "ͺ",
     )
 
+    /** Marcas del árabe (bloques Arabic y Arabic Extended-A/B). */
+    fun isArabicMark(codePoint: Int): Boolean =
+        codePoint in 0x0610..0x061A || codePoint in 0x064B..0x065F || codePoint == 0x0670 ||
+            codePoint in 0x06D6..0x06ED || codePoint in 0x0898..0x089F || codePoint in 0x08CA..0x08FF
+
+    /** Cómo se muestra una marca suelta: sobre tatweel (ـ) si es árabe; si no, sobre un círculo punteado. */
+    fun displayOf(mark: String): String {
+        val first = mark.codePointAt(0)
+        return if (isArabicMark(first)) "\u0640$mark" else "\u25CC$mark"
+    }
+
     /** Marcas más usadas por alfabeto, para la barra rápida. */
     fun favoritesFor(script: Script?): List<String> = when (script) {
+        Script.ARABIC -> ARABIC_FAVORITES
         Script.IPA -> IPA_FAVORITES
         Script.GREEK -> GREEK_FAVORITES
         Script.CYRILLIC -> CYRILLIC_FAVORITES
@@ -105,6 +117,14 @@ object DiacriticComposer {
     private val CYRILLIC_FAVORITES = marks(
         0x0301, 0x0300, 0x0308, 0x0306, 0x0304, 0x0311, 0x0483, 0x0484, 0x0485, 0x0486, 0x0487,
         0x2DE0, 0x2DE1, 0x2DE2, 0x2DE3, 0xA66F, 0xA67C, 0xA67D,
+    )
+    /**
+     * Harakat, shadda, sukun, alif volada, madda, hamzas, y las vocales «v» del kurdo y otras lenguas:
+     * U+065A (carón árabe, v pequeña encima) y U+065B (circunflejo árabe, v invertida encima).
+     */
+    private val ARABIC_FAVORITES = marks(
+        0x064E, 0x064B, 0x064F, 0x064C, 0x0650, 0x064D, 0x0651, 0x0652, 0x0670, 0x0653, 0x0654, 0x0655,
+        0x065A, 0x065B, 0x065C, 0x0656, 0x0657, 0x0658, 0x0659, 0x065D, 0x065E, 0x065F,
     )
     private val GEORGIAN_FAVORITES = marks(0x0301, 0x0300, 0x0302, 0x0304, 0x0303, 0x0308, 0x0323)
 }

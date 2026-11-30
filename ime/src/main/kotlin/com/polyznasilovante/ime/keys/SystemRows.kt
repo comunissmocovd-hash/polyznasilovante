@@ -45,7 +45,8 @@ object SystemRows {
 
     /** Variantes del punto según el alfabeto. */
     fun periodPopup(script: Script?): List<String> = when (script) {
-        Script.ARABIC -> listOf("۔", "؟", "…", "!", "/", "@", "#")
+        // Signos numéricos árabes (van delante de las cifras y se extienden sobre o bajo ellas).
+        Script.ARABIC -> listOf("۔", "؟", "…", "!", "\u0600", "\u0601", "\u0602", "\u0603", "\u0604", "\u0605", "\u0890", "\u0891", "\u08E2")
         Script.GREEK -> listOf(";", "·", "…", "!", "/", "@", "#")
         else -> listOf("…", "·", "•", "?", "!", "/", "@", "#")
     }

@@ -1939,6 +1939,797 @@
 "ccc": 230,
 "block": "CYRILLIC_EXTENDED_B",
 "section": "CYRILLIC"
+},
+{
+"cp": "0610",
+"name": "ARABIC SIGN SALLALLAHOU ALAYHE WASSALLAM",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0611",
+"name": "ARABIC SIGN ALAYHE ASSALLAM",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0612",
+"name": "ARABIC SIGN RAHMATULLAH ALAYHE",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0613",
+"name": "ARABIC SIGN RADI ALLAHOU ANHU",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0614",
+"name": "ARABIC SIGN TAKHALLUS",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0615",
+"name": "ARABIC SMALL HIGH TAH",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0616",
+"name": "ARABIC SMALL HIGH LIGATURE ALEF WITH LAM WITH YEH",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0617",
+"name": "ARABIC SMALL HIGH ZAIN",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0618",
+"name": "ARABIC SMALL FATHA",
+"ccc": 30,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0619",
+"name": "ARABIC SMALL DAMMA",
+"ccc": 31,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "061A",
+"name": "ARABIC SMALL KASRA",
+"ccc": 32,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "064B",
+"name": "ARABIC FATHATAN",
+"ccc": 27,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "064C",
+"name": "ARABIC DAMMATAN",
+"ccc": 28,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "064D",
+"name": "ARABIC KASRATAN",
+"ccc": 29,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "064E",
+"name": "ARABIC FATHA",
+"ccc": 30,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "064F",
+"name": "ARABIC DAMMA",
+"ccc": 31,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0650",
+"name": "ARABIC KASRA",
+"ccc": 32,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0651",
+"name": "ARABIC SHADDA",
+"ccc": 33,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0652",
+"name": "ARABIC SUKUN",
+"ccc": 34,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0653",
+"name": "ARABIC MADDAH ABOVE",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0654",
+"name": "ARABIC HAMZA ABOVE",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0655",
+"name": "ARABIC HAMZA BELOW",
+"ccc": 220,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0656",
+"name": "ARABIC SUBSCRIPT ALEF",
+"ccc": 220,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0657",
+"name": "ARABIC INVERTED DAMMA",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0658",
+"name": "ARABIC MARK NOON GHUNNA",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0659",
+"name": "ARABIC ZWARAKAY",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "065A",
+"name": "ARABIC VOWEL SIGN SMALL V ABOVE",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "065B",
+"name": "ARABIC VOWEL SIGN INVERTED SMALL V ABOVE",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "065C",
+"name": "ARABIC VOWEL SIGN DOT BELOW",
+"ccc": 220,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "065D",
+"name": "ARABIC REVERSED DAMMA",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "065E",
+"name": "ARABIC FATHA WITH TWO DOTS",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "065F",
+"name": "ARABIC WAVY HAMZA BELOW",
+"ccc": 220,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0670",
+"name": "ARABIC LETTER SUPERSCRIPT ALEF",
+"ccc": 35,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "06D6",
+"name": "ARABIC SMALL HIGH LIGATURE SAD WITH LAM WITH ALEF MAKSURA",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "06D7",
+"name": "ARABIC SMALL HIGH LIGATURE QAF WITH LAM WITH ALEF MAKSURA",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "06D8",
+"name": "ARABIC SMALL HIGH MEEM INITIAL FORM",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "06D9",
+"name": "ARABIC SMALL HIGH LAM ALEF",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "06DA",
+"name": "ARABIC SMALL HIGH JEEM",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "06DB",
+"name": "ARABIC SMALL HIGH THREE DOTS",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "06DC",
+"name": "ARABIC SMALL HIGH SEEN",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "06DF",
+"name": "ARABIC SMALL HIGH ROUNDED ZERO",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "06E0",
+"name": "ARABIC SMALL HIGH UPRIGHT RECTANGULAR ZERO",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "06E1",
+"name": "ARABIC SMALL HIGH DOTLESS HEAD OF KHAH",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "06E2",
+"name": "ARABIC SMALL HIGH MEEM ISOLATED FORM",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "06E3",
+"name": "ARABIC SMALL LOW SEEN",
+"ccc": 220,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "06E4",
+"name": "ARABIC SMALL HIGH MADDA",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "06E7",
+"name": "ARABIC SMALL HIGH YEH",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "06E8",
+"name": "ARABIC SMALL HIGH NOON",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "06EA",
+"name": "ARABIC EMPTY CENTRE LOW STOP",
+"ccc": 220,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "06EB",
+"name": "ARABIC EMPTY CENTRE HIGH STOP",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "06EC",
+"name": "ARABIC ROUNDED HIGH STOP WITH FILLED CENTRE",
+"ccc": 230,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "06ED",
+"name": "ARABIC SMALL LOW MEEM",
+"ccc": 220,
+"block": "ARABIC",
+"section": "ARABIC"
+},
+{
+"cp": "0898",
+"name": "ARABIC SMALL HIGH WORD AL-JUZ",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_B",
+"section": "ARABIC"
+},
+{
+"cp": "0899",
+"name": "ARABIC SMALL LOW WORD ISHMAAM",
+"ccc": 220,
+"block": "ARABIC_EXTENDED_B",
+"section": "ARABIC"
+},
+{
+"cp": "089A",
+"name": "ARABIC SMALL LOW WORD IMAALA",
+"ccc": 220,
+"block": "ARABIC_EXTENDED_B",
+"section": "ARABIC"
+},
+{
+"cp": "089B",
+"name": "ARABIC SMALL LOW WORD TASHEEL",
+"ccc": 220,
+"block": "ARABIC_EXTENDED_B",
+"section": "ARABIC"
+},
+{
+"cp": "089C",
+"name": "ARABIC MADDA WAAJIB",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_B",
+"section": "ARABIC"
+},
+{
+"cp": "089D",
+"name": "ARABIC SUPERSCRIPT ALEF MOKHASSAS",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_B",
+"section": "ARABIC"
+},
+{
+"cp": "089E",
+"name": "ARABIC DOUBLED MADDA",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_B",
+"section": "ARABIC"
+},
+{
+"cp": "089F",
+"name": "ARABIC HALF MADDA OVER MADDA",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_B",
+"section": "ARABIC"
+},
+{
+"cp": "08CA",
+"name": "ARABIC SMALL HIGH FARSI YEH",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08CB",
+"name": "ARABIC SMALL HIGH YEH BARREE WITH TWO DOTS BELOW",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08CC",
+"name": "ARABIC SMALL HIGH WORD SAH",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08CD",
+"name": "ARABIC SMALL HIGH ZAH",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08CE",
+"name": "ARABIC LARGE ROUND DOT ABOVE",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08CF",
+"name": "ARABIC LARGE ROUND DOT BELOW",
+"ccc": 220,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08D0",
+"name": "ARABIC SUKUN BELOW",
+"ccc": 220,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08D1",
+"name": "ARABIC LARGE CIRCLE BELOW",
+"ccc": 220,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08D2",
+"name": "ARABIC LARGE ROUND DOT INSIDE CIRCLE BELOW",
+"ccc": 220,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08D3",
+"name": "ARABIC SMALL LOW WAW",
+"ccc": 220,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08D4",
+"name": "ARABIC SMALL HIGH WORD AR-RUB",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08D5",
+"name": "ARABIC SMALL HIGH SAD",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08D6",
+"name": "ARABIC SMALL HIGH AIN",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08D7",
+"name": "ARABIC SMALL HIGH QAF",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08D8",
+"name": "ARABIC SMALL HIGH NOON WITH KASRA",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08D9",
+"name": "ARABIC SMALL LOW NOON WITH KASRA",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08DA",
+"name": "ARABIC SMALL HIGH WORD ATH-THALATHA",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08DB",
+"name": "ARABIC SMALL HIGH WORD AS-SAJDA",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08DC",
+"name": "ARABIC SMALL HIGH WORD AN-NISF",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08DD",
+"name": "ARABIC SMALL HIGH WORD SAKTA",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08DE",
+"name": "ARABIC SMALL HIGH WORD QIF",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08DF",
+"name": "ARABIC SMALL HIGH WORD WAQFA",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08E0",
+"name": "ARABIC SMALL HIGH FOOTNOTE MARKER",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08E1",
+"name": "ARABIC SMALL HIGH SIGN SAFHA",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08E3",
+"name": "ARABIC TURNED DAMMA BELOW",
+"ccc": 220,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08E4",
+"name": "ARABIC CURLY FATHA",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08E5",
+"name": "ARABIC CURLY DAMMA",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08E6",
+"name": "ARABIC CURLY KASRA",
+"ccc": 220,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08E7",
+"name": "ARABIC CURLY FATHATAN",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08E8",
+"name": "ARABIC CURLY DAMMATAN",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08E9",
+"name": "ARABIC CURLY KASRATAN",
+"ccc": 220,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08EA",
+"name": "ARABIC TONE ONE DOT ABOVE",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08EB",
+"name": "ARABIC TONE TWO DOTS ABOVE",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08EC",
+"name": "ARABIC TONE LOOP ABOVE",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08ED",
+"name": "ARABIC TONE ONE DOT BELOW",
+"ccc": 220,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08EE",
+"name": "ARABIC TONE TWO DOTS BELOW",
+"ccc": 220,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08EF",
+"name": "ARABIC TONE LOOP BELOW",
+"ccc": 220,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08F0",
+"name": "ARABIC OPEN FATHATAN",
+"ccc": 27,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08F1",
+"name": "ARABIC OPEN DAMMATAN",
+"ccc": 28,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08F2",
+"name": "ARABIC OPEN KASRATAN",
+"ccc": 29,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08F3",
+"name": "ARABIC SMALL HIGH WAW",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08F4",
+"name": "ARABIC FATHA WITH RING",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08F5",
+"name": "ARABIC FATHA WITH DOT ABOVE",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08F6",
+"name": "ARABIC KASRA WITH DOT BELOW",
+"ccc": 220,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08F7",
+"name": "ARABIC LEFT ARROWHEAD ABOVE",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08F8",
+"name": "ARABIC RIGHT ARROWHEAD ABOVE",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08F9",
+"name": "ARABIC LEFT ARROWHEAD BELOW",
+"ccc": 220,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08FA",
+"name": "ARABIC RIGHT ARROWHEAD BELOW",
+"ccc": 220,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08FB",
+"name": "ARABIC DOUBLE RIGHT ARROWHEAD ABOVE",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08FC",
+"name": "ARABIC DOUBLE RIGHT ARROWHEAD ABOVE WITH DOT",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08FD",
+"name": "ARABIC RIGHT ARROWHEAD ABOVE WITH DOT",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08FE",
+"name": "ARABIC DAMMA WITH DOT",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
+},
+{
+"cp": "08FF",
+"name": "ARABIC MARK SIDEWAYS NOON GHUNNA",
+"ccc": 230,
+"block": "ARABIC_EXTENDED_A",
+"section": "ARABIC"
 }
 ]
 }

@@ -17,6 +17,7 @@ enum class MarkSection(val labelEs: String) {
     OVERLAY("Superpuestos"),
     DOUBLE("Dobles"),
     CYRILLIC("Cirílicos"),
+    ARABIC("Árabes"),
     OTHER("Otros"),
 }
 
@@ -34,9 +35,12 @@ data class CombiningMark(
 
     val text: String get() = String(Character.toChars(codePoint))
 
-    /** Para mostrarla sola: sobre un círculo punteado (dos si es doble). */
+    /** Para mostrarla sola: sobre un círculo punteado (dos si es doble; tatweel si es árabe). */
     val display: String
-        get() = if (section == MarkSection.DOUBLE) "$DOTTED_CIRCLE$text$DOTTED_CIRCLE" else "$DOTTED_CIRCLE$text"
+        get() = when (section) {
+            MarkSection.DOUBLE -> "$DOTTED_CIRCLE$text$DOTTED_CIRCLE"
+            else -> DiacriticComposer.displayOf(text)
+        }
 
     val codeLabel: String get() = "U+$hex"
 
