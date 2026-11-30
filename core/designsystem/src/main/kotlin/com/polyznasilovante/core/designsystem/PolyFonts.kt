@@ -81,4 +81,4 @@ fun rememberKeyFontFamily(font: KeyFont): FontFamily {
 }
 
 /** Familia de los rótulos de las teclas para todo el teclado. */
-val LocalKeyFontFamily = staticCompositionLocalOf { FontFamily.Default }
+val LocalKeyFontFamily = staticCompositionLocalOf<FontFamily> { FontFamily.Default }
