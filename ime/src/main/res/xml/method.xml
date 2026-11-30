@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Descriptor del teclado: el sistema lo lista con este nombre y abre el hub desde sus ajustes. -->
+<input-method xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="com.polyznasilovante.app.MainActivity"
+    android:supportsSwitchingToNextInputMethod="true">
+    <subtype
+        android:imeSubtypeMode="keyboard"
+        android:imeSubtypeLocale="mul"
+        android:languageTag="mul"
+        android:label="@string/ime_subtype_label"
+        android:isAsciiCapable="true" />
+</input-method>

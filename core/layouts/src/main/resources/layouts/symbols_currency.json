@@ -1,0 +1,258 @@
+{
+ "id": "symbols_currency",
+ "name": "Monedas",
+ "version": 1,
+ "rows": [
+  {
+   "keys": [
+    {
+     "type": "char",
+     "text": "€",
+     "popup": [
+      "₠"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "$",
+     "popup": [
+      "¢",
+      "﹩"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "£",
+     "popup": [
+      "₤"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "¥",
+     "popup": [
+      "円",
+      "元"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "¢",
+     "popup": [
+      "₵",
+      "₡"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "₽",
+     "popup": [
+      "₱",
+      "₲"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "₹",
+     "popup": [
+      "₨",
+      "৳",
+      "৲",
+      "૱",
+      "௹"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "₩",
+     "popup": [
+      "₭",
+      "₮"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "₪",
+     "popup": [
+      "₸",
+      "₼"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "₾",
+     "popup": [
+      "₺",
+      "₴"
+     ]
+    }
+   ]
+  },
+  {
+   "keys": [
+    {
+     "type": "char",
+     "text": "₿",
+     "popup": [
+      "₳"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "¤"
+    },
+    {
+     "type": "char",
+     "text": "₦",
+     "popup": [
+      "₰"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "₫",
+     "popup": [
+      "₯"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "₣",
+     "popup": [
+      "₢",
+      "₥",
+      "₧"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "₶",
+     "popup": [
+      "₷",
+      "₻"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "฿",
+     "popup": [
+      "៛"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "؋",
+     "popup": [
+      "﷼"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "₺"
+    },
+    {
+     "type": "char",
+     "text": "₴"
+    }
+   ]
+  },
+  {
+   "keys": [
+    {
+     "type": "char",
+     "text": "⃃"
+    },
+    {
+     "type": "char",
+     "text": "⃂"
+    },
+    {
+     "type": "char",
+     "text": "⃁"
+    },
+    {
+     "type": "char",
+     "text": "⃀"
+    },
+    {
+     "type": "char",
+     "text": "﷼"
+    },
+    {
+     "type": "char",
+     "text": "₸"
+    },
+    {
+     "type": "char",
+     "text": "₼"
+    },
+    {
+     "type": "char",
+     "text": "₱"
+    },
+    {
+     "type": "char",
+     "text": "₲"
+    },
+    {
+     "type": "char",
+     "text": "₵"
+    }
+   ]
+  },
+  {
+   "keys": [
+    {
+     "type": "char",
+     "text": "%",
+     "popup": [
+      "‰",
+      "‱"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "#",
+     "popup": [
+      "№"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "+",
+     "popup": [
+      "±"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "−"
+    },
+    {
+     "type": "char",
+     "text": "×"
+    },
+    {
+     "type": "char",
+     "text": "÷"
+    },
+    {
+     "type": "char",
+     "text": "="
+    },
+    {
+     "type": "char",
+     "text": ".",
+     "popup": [
+      ","
+     ]
+    },
+    {
+     "type": "action",
+     "action": "BACKSPACE",
+     "width": 2.0
+    }
+   ]
+  }
+ ]
+}

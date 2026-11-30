@@ -1,0 +1,376 @@
+{
+ "id": "symbols_punctuation",
+ "name": "Puntuación",
+ "version": 1,
+ "rows": [
+  {
+   "keys": [
+    {
+     "type": "char",
+     "text": ".",
+     "popup": [
+      "…",
+      "․",
+      "‥"
+     ]
+    },
+    {
+     "type": "char",
+     "text": ",",
+     "popup": [
+      "‚",
+      "،"
+     ]
+    },
+    {
+     "type": "char",
+     "text": ";",
+     "popup": [
+      "⁏",
+      "؛"
+     ]
+    },
+    {
+     "type": "char",
+     "text": ":",
+     "popup": [
+      "∶",
+      "꞉"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "!",
+     "popup": [
+      "¡",
+      "‼",
+      "⁉",
+      "ǃ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "?",
+     "popup": [
+      "¿",
+      "⁇",
+      "⁈",
+      "‽",
+      "⸘",
+      "؟"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "\"",
+     "popup": [
+      "“",
+      "”",
+      "„",
+      "‟",
+      "«",
+      "»",
+      "″"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "'",
+     "popup": [
+      "‘",
+      "’",
+      "‚",
+      "‛",
+      "‹",
+      "›",
+      "′"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "(",
+     "popup": [
+      "[",
+      "{",
+      "⟨",
+      "⸨",
+      "⁽",
+      "₍"
+     ]
+    },
+    {
+     "type": "char",
+     "text": ")",
+     "popup": [
+      "]",
+      "}",
+      "⟩",
+      "⸩",
+      "⁾",
+      "₎"
+     ]
+    }
+   ]
+  },
+  {
+   "keys": [
+    {
+     "type": "char",
+     "text": "-",
+     "popup": [
+      "‐",
+      "‑",
+      "‒",
+      "–",
+      "—",
+      "―",
+      "⸺",
+      "⸻",
+      "⁃"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "_",
+     "popup": [
+      "‗",
+      "‾",
+      "﹏"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "/",
+     "popup": [
+      "⁄",
+      "∕",
+      "⧸"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "\\",
+     "popup": [
+      "⧹",
+      "∖"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "|",
+     "popup": [
+      "¦",
+      "‖"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "·",
+     "popup": [
+      "•",
+      "‧",
+      "∙",
+      "⋅",
+      "・"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "*",
+     "popup": [
+      "⁎",
+      "⁑",
+      "⁂",
+      "✱",
+      "✲"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "&",
+     "popup": [
+      "⁊",
+      "﹠"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "@",
+     "popup": [
+      "﹫"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "#",
+     "popup": [
+      "♯",
+      "﹟"
+     ]
+    }
+   ]
+  },
+  {
+   "keys": [
+    {
+     "type": "char",
+     "text": "«",
+     "popup": [
+      "‹",
+      "⟪"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "»",
+     "popup": [
+      "›",
+      "⟫"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "„",
+     "popup": [
+      "“",
+      "‚",
+      "‘"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "“",
+     "popup": [
+      "”",
+      "‟"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "‘",
+     "popup": [
+      "’",
+      "‛"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "¶",
+     "popup": [
+      "⁋",
+      "❡",
+      "⸿"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "§",
+     "popup": [
+      "⸹"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "†",
+     "popup": [
+      "‡",
+      "⸸",
+      "⹋"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "※",
+     "popup": [
+      "⁜",
+      "⁛",
+      "⁘",
+      "⁙"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "~",
+     "popup": [
+      "⁓",
+      "∼",
+      "〜"
+     ]
+    }
+   ]
+  },
+  {
+   "keys": [
+    {
+     "type": "char",
+     "text": "…",
+     "popup": [
+      "⋯",
+      "⋮",
+      "⋰",
+      "⋱"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "`",
+     "popup": [
+      "´",
+      "ˋ",
+      "ˊ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "^",
+     "popup": [
+      "ˆ",
+      "‸",
+      "⁁"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "¨",
+     "popup": [
+      "˝"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "¸",
+     "popup": [
+      "˛"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "¬",
+     "popup": [
+      "⌐"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "⸮",
+     "popup": [
+      "⁇"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "°",
+     "popup": [
+      "º",
+      "˚"
+     ]
+    },
+    {
+     "type": "action",
+     "action": "BACKSPACE",
+     "width": 2.0
+    }
+   ]
+  }
+ ]
+}

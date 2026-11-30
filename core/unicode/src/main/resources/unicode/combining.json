@@ -1,0 +1,1944 @@
+{
+"unicodeVersion": "15.1.0",
+"marks": [
+{
+"cp": "0300",
+"name": "COMBINING GRAVE ACCENT",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0301",
+"name": "COMBINING ACUTE ACCENT",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0302",
+"name": "COMBINING CIRCUMFLEX ACCENT",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0303",
+"name": "COMBINING TILDE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0304",
+"name": "COMBINING MACRON",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0305",
+"name": "COMBINING OVERLINE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0306",
+"name": "COMBINING BREVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0307",
+"name": "COMBINING DOT ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0308",
+"name": "COMBINING DIAERESIS",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0309",
+"name": "COMBINING HOOK ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "030A",
+"name": "COMBINING RING ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "030B",
+"name": "COMBINING DOUBLE ACUTE ACCENT",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "030C",
+"name": "COMBINING CARON",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "030D",
+"name": "COMBINING VERTICAL LINE ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "030E",
+"name": "COMBINING DOUBLE VERTICAL LINE ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "030F",
+"name": "COMBINING DOUBLE GRAVE ACCENT",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "0310",
+"name": "COMBINING CANDRABINDU",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0311",
+"name": "COMBINING INVERTED BREVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0312",
+"name": "COMBINING TURNED COMMA ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0313",
+"name": "COMBINING COMMA ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0314",
+"name": "COMBINING REVERSED COMMA ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0315",
+"name": "COMBINING COMMA ABOVE RIGHT",
+"ccc": 232,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0316",
+"name": "COMBINING GRAVE ACCENT BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0317",
+"name": "COMBINING ACUTE ACCENT BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0318",
+"name": "COMBINING LEFT TACK BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0319",
+"name": "COMBINING RIGHT TACK BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "031A",
+"name": "COMBINING LEFT ANGLE ABOVE",
+"ccc": 232,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "031B",
+"name": "COMBINING HORN",
+"ccc": 216,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "031C",
+"name": "COMBINING LEFT HALF RING BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "031D",
+"name": "COMBINING UP TACK BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "031E",
+"name": "COMBINING DOWN TACK BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "031F",
+"name": "COMBINING PLUS SIGN BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0320",
+"name": "COMBINING MINUS SIGN BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0321",
+"name": "COMBINING PALATALIZED HOOK BELOW",
+"ccc": 202,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0322",
+"name": "COMBINING RETROFLEX HOOK BELOW",
+"ccc": 202,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0323",
+"name": "COMBINING DOT BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0324",
+"name": "COMBINING DIAERESIS BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0325",
+"name": "COMBINING RING BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0326",
+"name": "COMBINING COMMA BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0327",
+"name": "COMBINING CEDILLA",
+"ccc": 202,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0328",
+"name": "COMBINING OGONEK",
+"ccc": 202,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0329",
+"name": "COMBINING VERTICAL LINE BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "032A",
+"name": "COMBINING BRIDGE BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "032B",
+"name": "COMBINING INVERTED DOUBLE ARCH BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "032C",
+"name": "COMBINING CARON BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "032D",
+"name": "COMBINING CIRCUMFLEX ACCENT BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "032E",
+"name": "COMBINING BREVE BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "032F",
+"name": "COMBINING INVERTED BREVE BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0330",
+"name": "COMBINING TILDE BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0331",
+"name": "COMBINING MACRON BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0332",
+"name": "COMBINING LOW LINE",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0333",
+"name": "COMBINING DOUBLE LOW LINE",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "0334",
+"name": "COMBINING TILDE OVERLAY",
+"ccc": 1,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "OVERLAY"
+},
+{
+"cp": "0335",
+"name": "COMBINING SHORT STROKE OVERLAY",
+"ccc": 1,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "OVERLAY"
+},
+{
+"cp": "0336",
+"name": "COMBINING LONG STROKE OVERLAY",
+"ccc": 1,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "OVERLAY"
+},
+{
+"cp": "0337",
+"name": "COMBINING SHORT SOLIDUS OVERLAY",
+"ccc": 1,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "OVERLAY"
+},
+{
+"cp": "0338",
+"name": "COMBINING LONG SOLIDUS OVERLAY",
+"ccc": 1,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "OVERLAY"
+},
+{
+"cp": "0339",
+"name": "COMBINING RIGHT HALF RING BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "033A",
+"name": "COMBINING INVERTED BRIDGE BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "033B",
+"name": "COMBINING SQUARE BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "033C",
+"name": "COMBINING SEAGULL BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "033D",
+"name": "COMBINING X ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "033E",
+"name": "COMBINING VERTICAL TILDE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "033F",
+"name": "COMBINING DOUBLE OVERLINE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "0340",
+"name": "COMBINING GRAVE TONE MARK",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0341",
+"name": "COMBINING ACUTE TONE MARK",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0342",
+"name": "COMBINING GREEK PERISPOMENI",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0343",
+"name": "COMBINING GREEK KORONIS",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0344",
+"name": "COMBINING GREEK DIALYTIKA TONOS",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0345",
+"name": "COMBINING GREEK YPOGEGRAMMENI",
+"ccc": 240,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "OTHER"
+},
+{
+"cp": "0346",
+"name": "COMBINING BRIDGE ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0347",
+"name": "COMBINING EQUALS SIGN BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0348",
+"name": "COMBINING DOUBLE VERTICAL LINE BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "0349",
+"name": "COMBINING LEFT ANGLE BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "034A",
+"name": "COMBINING NOT TILDE ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "034B",
+"name": "COMBINING HOMOTHETIC ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "034C",
+"name": "COMBINING ALMOST EQUAL TO ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "034D",
+"name": "COMBINING LEFT RIGHT ARROW BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "034E",
+"name": "COMBINING UPWARDS ARROW BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0350",
+"name": "COMBINING RIGHT ARROWHEAD ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0351",
+"name": "COMBINING LEFT HALF RING ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0352",
+"name": "COMBINING FERMATA",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0353",
+"name": "COMBINING X BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0354",
+"name": "COMBINING LEFT ARROWHEAD BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0355",
+"name": "COMBINING RIGHT ARROWHEAD BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0356",
+"name": "COMBINING RIGHT ARROWHEAD AND UP ARROWHEAD BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "0357",
+"name": "COMBINING RIGHT HALF RING ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0358",
+"name": "COMBINING DOT ABOVE RIGHT",
+"ccc": 232,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0359",
+"name": "COMBINING ASTERISK BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "BELOW"
+},
+{
+"cp": "035A",
+"name": "COMBINING DOUBLE RING BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "035B",
+"name": "COMBINING ZIGZAG ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "035C",
+"name": "COMBINING DOUBLE BREVE BELOW",
+"ccc": 233,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "035D",
+"name": "COMBINING DOUBLE BREVE",
+"ccc": 234,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "035E",
+"name": "COMBINING DOUBLE MACRON",
+"ccc": 234,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "035F",
+"name": "COMBINING DOUBLE MACRON BELOW",
+"ccc": 233,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "0360",
+"name": "COMBINING DOUBLE TILDE",
+"ccc": 234,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "0361",
+"name": "COMBINING DOUBLE INVERTED BREVE",
+"ccc": 234,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "0362",
+"name": "COMBINING DOUBLE RIGHTWARDS ARROW BELOW",
+"ccc": 233,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "0363",
+"name": "COMBINING LATIN SMALL LETTER A",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0364",
+"name": "COMBINING LATIN SMALL LETTER E",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0365",
+"name": "COMBINING LATIN SMALL LETTER I",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0366",
+"name": "COMBINING LATIN SMALL LETTER O",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0367",
+"name": "COMBINING LATIN SMALL LETTER U",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0368",
+"name": "COMBINING LATIN SMALL LETTER C",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "0369",
+"name": "COMBINING LATIN SMALL LETTER D",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "036A",
+"name": "COMBINING LATIN SMALL LETTER H",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "036B",
+"name": "COMBINING LATIN SMALL LETTER M",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "036C",
+"name": "COMBINING LATIN SMALL LETTER R",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "036D",
+"name": "COMBINING LATIN SMALL LETTER T",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "036E",
+"name": "COMBINING LATIN SMALL LETTER V",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "036F",
+"name": "COMBINING LATIN SMALL LETTER X",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS",
+"section": "ABOVE"
+},
+{
+"cp": "1AB0",
+"name": "COMBINING DOUBLED CIRCUMFLEX ACCENT",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "DOUBLE"
+},
+{
+"cp": "1AB1",
+"name": "COMBINING DIAERESIS-RING",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "ABOVE"
+},
+{
+"cp": "1AB2",
+"name": "COMBINING INFINITY",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "ABOVE"
+},
+{
+"cp": "1AB3",
+"name": "COMBINING DOWNWARDS ARROW",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "ABOVE"
+},
+{
+"cp": "1AB4",
+"name": "COMBINING TRIPLE DOT",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "ABOVE"
+},
+{
+"cp": "1AB5",
+"name": "COMBINING X-X BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "BELOW"
+},
+{
+"cp": "1AB6",
+"name": "COMBINING WIGGLY LINE BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "BELOW"
+},
+{
+"cp": "1AB7",
+"name": "COMBINING OPEN MARK BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "BELOW"
+},
+{
+"cp": "1AB8",
+"name": "COMBINING DOUBLE OPEN MARK BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "DOUBLE"
+},
+{
+"cp": "1AB9",
+"name": "COMBINING LIGHT CENTRALIZATION STROKE BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "OVERLAY"
+},
+{
+"cp": "1ABA",
+"name": "COMBINING STRONG CENTRALIZATION STROKE BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "OVERLAY"
+},
+{
+"cp": "1ABB",
+"name": "COMBINING PARENTHESES ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "ABOVE"
+},
+{
+"cp": "1ABC",
+"name": "COMBINING DOUBLE PARENTHESES ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "DOUBLE"
+},
+{
+"cp": "1ABD",
+"name": "COMBINING PARENTHESES BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "BELOW"
+},
+{
+"cp": "1ABE",
+"name": "COMBINING PARENTHESES OVERLAY",
+"ccc": 0,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "OVERLAY"
+},
+{
+"cp": "1ABF",
+"name": "COMBINING LATIN SMALL LETTER W BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "BELOW"
+},
+{
+"cp": "1AC0",
+"name": "COMBINING LATIN SMALL LETTER TURNED W BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "BELOW"
+},
+{
+"cp": "1AC1",
+"name": "COMBINING LEFT PARENTHESIS ABOVE LEFT",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "ABOVE"
+},
+{
+"cp": "1AC2",
+"name": "COMBINING RIGHT PARENTHESIS ABOVE RIGHT",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "ABOVE"
+},
+{
+"cp": "1AC3",
+"name": "COMBINING LEFT PARENTHESIS BELOW LEFT",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "BELOW"
+},
+{
+"cp": "1AC4",
+"name": "COMBINING RIGHT PARENTHESIS BELOW RIGHT",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "BELOW"
+},
+{
+"cp": "1AC5",
+"name": "COMBINING SQUARE BRACKETS ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "ABOVE"
+},
+{
+"cp": "1AC6",
+"name": "COMBINING NUMBER SIGN ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "ABOVE"
+},
+{
+"cp": "1AC7",
+"name": "COMBINING INVERTED DOUBLE ARCH ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "DOUBLE"
+},
+{
+"cp": "1AC8",
+"name": "COMBINING PLUS SIGN ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "ABOVE"
+},
+{
+"cp": "1AC9",
+"name": "COMBINING DOUBLE PLUS SIGN ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "DOUBLE"
+},
+{
+"cp": "1ACA",
+"name": "COMBINING DOUBLE PLUS SIGN BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "DOUBLE"
+},
+{
+"cp": "1ACB",
+"name": "COMBINING TRIPLE ACUTE ACCENT",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "ABOVE"
+},
+{
+"cp": "1ACC",
+"name": "COMBINING LATIN SMALL LETTER INSULAR G",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "ABOVE"
+},
+{
+"cp": "1ACD",
+"name": "COMBINING LATIN SMALL LETTER INSULAR R",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "ABOVE"
+},
+{
+"cp": "1ACE",
+"name": "COMBINING LATIN SMALL LETTER INSULAR T",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_EXTENDED",
+"section": "ABOVE"
+},
+{
+"cp": "1DC0",
+"name": "COMBINING DOTTED GRAVE ACCENT",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DC1",
+"name": "COMBINING DOTTED ACUTE ACCENT",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DC2",
+"name": "COMBINING SNAKE BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "BELOW"
+},
+{
+"cp": "1DC3",
+"name": "COMBINING SUSPENSION MARK",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DC4",
+"name": "COMBINING MACRON-ACUTE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DC5",
+"name": "COMBINING GRAVE-MACRON",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DC6",
+"name": "COMBINING MACRON-GRAVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DC7",
+"name": "COMBINING ACUTE-MACRON",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DC8",
+"name": "COMBINING GRAVE-ACUTE-GRAVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DC9",
+"name": "COMBINING ACUTE-GRAVE-ACUTE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DCA",
+"name": "COMBINING LATIN SMALL LETTER R BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "BELOW"
+},
+{
+"cp": "1DCB",
+"name": "COMBINING BREVE-MACRON",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DCC",
+"name": "COMBINING MACRON-BREVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DCD",
+"name": "COMBINING DOUBLE CIRCUMFLEX ABOVE",
+"ccc": 234,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "DOUBLE"
+},
+{
+"cp": "1DCE",
+"name": "COMBINING OGONEK ABOVE",
+"ccc": 214,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DCF",
+"name": "COMBINING ZIGZAG BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "BELOW"
+},
+{
+"cp": "1DD0",
+"name": "COMBINING IS BELOW",
+"ccc": 202,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "BELOW"
+},
+{
+"cp": "1DD1",
+"name": "COMBINING UR ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DD2",
+"name": "COMBINING US ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DD3",
+"name": "COMBINING LATIN SMALL LETTER FLATTENED OPEN A ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DD4",
+"name": "COMBINING LATIN SMALL LETTER AE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DD5",
+"name": "COMBINING LATIN SMALL LETTER AO",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DD6",
+"name": "COMBINING LATIN SMALL LETTER AV",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DD7",
+"name": "COMBINING LATIN SMALL LETTER C CEDILLA",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DD8",
+"name": "COMBINING LATIN SMALL LETTER INSULAR D",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DD9",
+"name": "COMBINING LATIN SMALL LETTER ETH",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DDA",
+"name": "COMBINING LATIN SMALL LETTER G",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DDB",
+"name": "COMBINING LATIN LETTER SMALL CAPITAL G",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DDC",
+"name": "COMBINING LATIN SMALL LETTER K",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DDD",
+"name": "COMBINING LATIN SMALL LETTER L",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DDE",
+"name": "COMBINING LATIN LETTER SMALL CAPITAL L",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DDF",
+"name": "COMBINING LATIN LETTER SMALL CAPITAL M",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DE0",
+"name": "COMBINING LATIN SMALL LETTER N",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DE1",
+"name": "COMBINING LATIN LETTER SMALL CAPITAL N",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DE2",
+"name": "COMBINING LATIN LETTER SMALL CAPITAL R",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DE3",
+"name": "COMBINING LATIN SMALL LETTER R ROTUNDA",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DE4",
+"name": "COMBINING LATIN SMALL LETTER S",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DE5",
+"name": "COMBINING LATIN SMALL LETTER LONG S",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DE6",
+"name": "COMBINING LATIN SMALL LETTER Z",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DE7",
+"name": "COMBINING LATIN SMALL LETTER ALPHA",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DE8",
+"name": "COMBINING LATIN SMALL LETTER B",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DE9",
+"name": "COMBINING LATIN SMALL LETTER BETA",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DEA",
+"name": "COMBINING LATIN SMALL LETTER SCHWA",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DEB",
+"name": "COMBINING LATIN SMALL LETTER F",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DEC",
+"name": "COMBINING LATIN SMALL LETTER L WITH DOUBLE MIDDLE TILDE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "DOUBLE"
+},
+{
+"cp": "1DED",
+"name": "COMBINING LATIN SMALL LETTER O WITH LIGHT CENTRALIZATION STROKE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "OVERLAY"
+},
+{
+"cp": "1DEE",
+"name": "COMBINING LATIN SMALL LETTER P",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DEF",
+"name": "COMBINING LATIN SMALL LETTER ESH",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DF0",
+"name": "COMBINING LATIN SMALL LETTER U WITH LIGHT CENTRALIZATION STROKE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "OVERLAY"
+},
+{
+"cp": "1DF1",
+"name": "COMBINING LATIN SMALL LETTER W",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DF2",
+"name": "COMBINING LATIN SMALL LETTER A WITH DIAERESIS",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DF3",
+"name": "COMBINING LATIN SMALL LETTER O WITH DIAERESIS",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DF4",
+"name": "COMBINING LATIN SMALL LETTER U WITH DIAERESIS",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DF5",
+"name": "COMBINING UP TACK ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DF6",
+"name": "COMBINING KAVYKA ABOVE RIGHT",
+"ccc": 232,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DF7",
+"name": "COMBINING KAVYKA ABOVE LEFT",
+"ccc": 228,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DF8",
+"name": "COMBINING DOT ABOVE LEFT",
+"ccc": 228,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DF9",
+"name": "COMBINING WIDE INVERTED BRIDGE BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "BELOW"
+},
+{
+"cp": "1DFA",
+"name": "COMBINING DOT BELOW LEFT",
+"ccc": 218,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "BELOW"
+},
+{
+"cp": "1DFB",
+"name": "COMBINING DELETION MARK",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DFC",
+"name": "COMBINING DOUBLE INVERTED BREVE BELOW",
+"ccc": 233,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "DOUBLE"
+},
+{
+"cp": "1DFD",
+"name": "COMBINING ALMOST EQUAL TO BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "BELOW"
+},
+{
+"cp": "1DFE",
+"name": "COMBINING LEFT ARROWHEAD ABOVE",
+"ccc": 230,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "ABOVE"
+},
+{
+"cp": "1DFF",
+"name": "COMBINING RIGHT ARROWHEAD AND DOWN ARROWHEAD BELOW",
+"ccc": 220,
+"block": "COMBINING_DIACRITICAL_MARKS_SUPPLEMENT",
+"section": "BELOW"
+},
+{
+"cp": "FE20",
+"name": "COMBINING LIGATURE LEFT HALF",
+"ccc": 230,
+"block": "COMBINING_HALF_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "FE21",
+"name": "COMBINING LIGATURE RIGHT HALF",
+"ccc": 230,
+"block": "COMBINING_HALF_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "FE22",
+"name": "COMBINING DOUBLE TILDE LEFT HALF",
+"ccc": 230,
+"block": "COMBINING_HALF_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "FE23",
+"name": "COMBINING DOUBLE TILDE RIGHT HALF",
+"ccc": 230,
+"block": "COMBINING_HALF_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "FE24",
+"name": "COMBINING MACRON LEFT HALF",
+"ccc": 230,
+"block": "COMBINING_HALF_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "FE25",
+"name": "COMBINING MACRON RIGHT HALF",
+"ccc": 230,
+"block": "COMBINING_HALF_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "FE26",
+"name": "COMBINING CONJOINING MACRON",
+"ccc": 230,
+"block": "COMBINING_HALF_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "FE27",
+"name": "COMBINING LIGATURE LEFT HALF BELOW",
+"ccc": 220,
+"block": "COMBINING_HALF_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "FE28",
+"name": "COMBINING LIGATURE RIGHT HALF BELOW",
+"ccc": 220,
+"block": "COMBINING_HALF_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "FE29",
+"name": "COMBINING TILDE LEFT HALF BELOW",
+"ccc": 220,
+"block": "COMBINING_HALF_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "FE2A",
+"name": "COMBINING TILDE RIGHT HALF BELOW",
+"ccc": 220,
+"block": "COMBINING_HALF_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "FE2B",
+"name": "COMBINING MACRON LEFT HALF BELOW",
+"ccc": 220,
+"block": "COMBINING_HALF_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "FE2C",
+"name": "COMBINING MACRON RIGHT HALF BELOW",
+"ccc": 220,
+"block": "COMBINING_HALF_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "FE2D",
+"name": "COMBINING CONJOINING MACRON BELOW",
+"ccc": 220,
+"block": "COMBINING_HALF_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "FE2E",
+"name": "COMBINING CYRILLIC TITLO LEFT HALF",
+"ccc": 230,
+"block": "COMBINING_HALF_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "FE2F",
+"name": "COMBINING CYRILLIC TITLO RIGHT HALF",
+"ccc": 230,
+"block": "COMBINING_HALF_MARKS",
+"section": "DOUBLE"
+},
+{
+"cp": "0483",
+"name": "COMBINING CYRILLIC TITLO",
+"ccc": 230,
+"block": "CYRILLIC",
+"section": "CYRILLIC"
+},
+{
+"cp": "0484",
+"name": "COMBINING CYRILLIC PALATALIZATION",
+"ccc": 230,
+"block": "CYRILLIC",
+"section": "CYRILLIC"
+},
+{
+"cp": "0485",
+"name": "COMBINING CYRILLIC DASIA PNEUMATA",
+"ccc": 230,
+"block": "CYRILLIC",
+"section": "CYRILLIC"
+},
+{
+"cp": "0486",
+"name": "COMBINING CYRILLIC PSILI PNEUMATA",
+"ccc": 230,
+"block": "CYRILLIC",
+"section": "CYRILLIC"
+},
+{
+"cp": "0487",
+"name": "COMBINING CYRILLIC POKRYTIE",
+"ccc": 230,
+"block": "CYRILLIC",
+"section": "CYRILLIC"
+},
+{
+"cp": "0488",
+"name": "COMBINING CYRILLIC HUNDRED THOUSANDS SIGN",
+"ccc": 0,
+"block": "CYRILLIC",
+"section": "CYRILLIC"
+},
+{
+"cp": "0489",
+"name": "COMBINING CYRILLIC MILLIONS SIGN",
+"ccc": 0,
+"block": "CYRILLIC",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DE0",
+"name": "COMBINING CYRILLIC LETTER BE",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DE1",
+"name": "COMBINING CYRILLIC LETTER VE",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DE2",
+"name": "COMBINING CYRILLIC LETTER GHE",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DE3",
+"name": "COMBINING CYRILLIC LETTER DE",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DE4",
+"name": "COMBINING CYRILLIC LETTER ZHE",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DE5",
+"name": "COMBINING CYRILLIC LETTER ZE",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DE6",
+"name": "COMBINING CYRILLIC LETTER KA",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DE7",
+"name": "COMBINING CYRILLIC LETTER EL",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DE8",
+"name": "COMBINING CYRILLIC LETTER EM",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DE9",
+"name": "COMBINING CYRILLIC LETTER EN",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DEA",
+"name": "COMBINING CYRILLIC LETTER O",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DEB",
+"name": "COMBINING CYRILLIC LETTER PE",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DEC",
+"name": "COMBINING CYRILLIC LETTER ER",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DED",
+"name": "COMBINING CYRILLIC LETTER ES",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DEE",
+"name": "COMBINING CYRILLIC LETTER TE",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DEF",
+"name": "COMBINING CYRILLIC LETTER HA",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DF0",
+"name": "COMBINING CYRILLIC LETTER TSE",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DF1",
+"name": "COMBINING CYRILLIC LETTER CHE",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DF2",
+"name": "COMBINING CYRILLIC LETTER SHA",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DF3",
+"name": "COMBINING CYRILLIC LETTER SHCHA",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DF4",
+"name": "COMBINING CYRILLIC LETTER FITA",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DF5",
+"name": "COMBINING CYRILLIC LETTER ES-TE",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DF6",
+"name": "COMBINING CYRILLIC LETTER A",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DF7",
+"name": "COMBINING CYRILLIC LETTER IE",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DF8",
+"name": "COMBINING CYRILLIC LETTER DJERV",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DF9",
+"name": "COMBINING CYRILLIC LETTER MONOGRAPH UK",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DFA",
+"name": "COMBINING CYRILLIC LETTER YAT",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DFB",
+"name": "COMBINING CYRILLIC LETTER YU",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DFC",
+"name": "COMBINING CYRILLIC LETTER IOTIFIED A",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DFD",
+"name": "COMBINING CYRILLIC LETTER LITTLE YUS",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DFE",
+"name": "COMBINING CYRILLIC LETTER BIG YUS",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "2DFF",
+"name": "COMBINING CYRILLIC LETTER IOTIFIED BIG YUS",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_A",
+"section": "CYRILLIC"
+},
+{
+"cp": "A66F",
+"name": "COMBINING CYRILLIC VZMET",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_B",
+"section": "CYRILLIC"
+},
+{
+"cp": "A670",
+"name": "COMBINING CYRILLIC TEN MILLIONS SIGN",
+"ccc": 0,
+"block": "CYRILLIC_EXTENDED_B",
+"section": "CYRILLIC"
+},
+{
+"cp": "A671",
+"name": "COMBINING CYRILLIC HUNDRED MILLIONS SIGN",
+"ccc": 0,
+"block": "CYRILLIC_EXTENDED_B",
+"section": "CYRILLIC"
+},
+{
+"cp": "A672",
+"name": "COMBINING CYRILLIC THOUSAND MILLIONS SIGN",
+"ccc": 0,
+"block": "CYRILLIC_EXTENDED_B",
+"section": "CYRILLIC"
+},
+{
+"cp": "A674",
+"name": "COMBINING CYRILLIC LETTER UKRAINIAN IE",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_B",
+"section": "CYRILLIC"
+},
+{
+"cp": "A675",
+"name": "COMBINING CYRILLIC LETTER I",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_B",
+"section": "CYRILLIC"
+},
+{
+"cp": "A676",
+"name": "COMBINING CYRILLIC LETTER YI",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_B",
+"section": "CYRILLIC"
+},
+{
+"cp": "A677",
+"name": "COMBINING CYRILLIC LETTER U",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_B",
+"section": "CYRILLIC"
+},
+{
+"cp": "A678",
+"name": "COMBINING CYRILLIC LETTER HARD SIGN",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_B",
+"section": "CYRILLIC"
+},
+{
+"cp": "A679",
+"name": "COMBINING CYRILLIC LETTER YERU",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_B",
+"section": "CYRILLIC"
+},
+{
+"cp": "A67A",
+"name": "COMBINING CYRILLIC LETTER SOFT SIGN",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_B",
+"section": "CYRILLIC"
+},
+{
+"cp": "A67B",
+"name": "COMBINING CYRILLIC LETTER OMEGA",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_B",
+"section": "CYRILLIC"
+},
+{
+"cp": "A67C",
+"name": "COMBINING CYRILLIC KAVYKA",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_B",
+"section": "CYRILLIC"
+},
+{
+"cp": "A67D",
+"name": "COMBINING CYRILLIC PAYEROK",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_B",
+"section": "CYRILLIC"
+},
+{
+"cp": "A69E",
+"name": "COMBINING CYRILLIC LETTER EF",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_B",
+"section": "CYRILLIC"
+},
+{
+"cp": "A69F",
+"name": "COMBINING CYRILLIC LETTER IOTIFIED E",
+"ccc": 230,
+"block": "CYRILLIC_EXTENDED_B",
+"section": "CYRILLIC"
+}
+]
+}

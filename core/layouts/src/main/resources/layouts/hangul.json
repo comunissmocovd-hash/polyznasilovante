@@ -1,0 +1,275 @@
+{
+ "id": "hangul",
+ "name": "Hangul jamo (dubeolsik)",
+ "script": "HANGUL",
+ "version": 1,
+ "rows": [
+  {
+   "keys": [
+    {
+     "type": "char",
+     "text": "ᄇ",
+     "shifted": "ᄈ",
+     "label": "ㅂ",
+     "shiftedLabel": "ㅃ",
+     "popup": [
+      "ᄫ",
+      "ᄬ",
+      "ᄡ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᄌ",
+     "shifted": "ᄍ",
+     "label": "ㅈ",
+     "shiftedLabel": "ㅉ",
+     "popup": [
+      "ᅎ",
+      "ᅐ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᄃ",
+     "shifted": "ᄄ",
+     "label": "ㄷ",
+     "shiftedLabel": "ㄸ",
+     "popup": [
+      "ᄗ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᄀ",
+     "shifted": "ᄁ",
+     "label": "ㄱ",
+     "shiftedLabel": "ㄲ",
+     "popup": [
+      "ᅚ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᄉ",
+     "shifted": "ᄊ",
+     "label": "ㅅ",
+     "shiftedLabel": "ㅆ",
+     "popup": [
+      "ᅀ",
+      "ᄼ",
+      "ᄾ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᅭ",
+     "label": "ㅛ",
+     "popup": [
+      "ᆄ",
+      "ᆅ",
+      "ᆈ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᅧ",
+     "label": "ㅕ",
+     "popup": [
+      "ᆀ",
+      "ᆁ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᅣ",
+     "label": "ㅑ",
+     "popup": [
+      "ᅸ",
+      "ᅹ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᅢ",
+     "shifted": "ᅤ",
+     "label": "ㅐ",
+     "shiftedLabel": "ㅒ"
+    },
+    {
+     "type": "char",
+     "text": "ᅦ",
+     "shifted": "ᅨ",
+     "label": "ㅔ",
+     "shiftedLabel": "ㅖ"
+    }
+   ]
+  },
+  {
+   "keys": [
+    {
+     "type": "spacer",
+     "width": 0.5
+    },
+    {
+     "type": "char",
+     "text": "ᄆ",
+     "label": "ㅁ",
+     "popup": [
+      "ᄝ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᄂ",
+     "label": "ㄴ",
+     "popup": [
+      "ᄓ",
+      "ᄔ",
+      "ᄕ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᄋ",
+     "label": "ㅇ",
+     "popup": [
+      "ᅌ",
+      "ᅙ",
+      "ᅟ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᄅ",
+     "label": "ㄹ",
+     "popup": [
+      "ᄛ",
+      "ᄘ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᄒ",
+     "label": "ㅎ",
+     "popup": [
+      "ᅙ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᅩ",
+     "label": "ㅗ",
+     "popup": [
+      "ᅪ",
+      "ᅫ",
+      "ᅬ",
+      "ᆂ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᅥ",
+     "label": "ㅓ",
+     "popup": [
+      "ᅼ",
+      "ᅾ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᅡ",
+     "label": "ㅏ",
+     "popup": [
+      "ᆞ",
+      "ᆢ",
+      "ᅠ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᅵ",
+     "label": "ㅣ",
+     "popup": [
+      "ᆘ",
+      "ᆜ"
+     ]
+    },
+    {
+     "type": "spacer",
+     "width": 0.5
+    }
+   ]
+  },
+  {
+   "keys": [
+    {
+     "type": "action",
+     "action": "SHIFT",
+     "width": 1.5
+    },
+    {
+     "type": "char",
+     "text": "ᄏ",
+     "label": "ㅋ"
+    },
+    {
+     "type": "char",
+     "text": "ᄐ",
+     "label": "ㅌ"
+    },
+    {
+     "type": "char",
+     "text": "ᄎ",
+     "label": "ㅊ",
+     "popup": [
+      "ᅔ",
+      "ᅕ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᄑ",
+     "label": "ㅍ",
+     "popup": [
+      "ᅗ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᅲ",
+     "label": "ㅠ",
+     "popup": [
+      "ᆔ",
+      "ᆑ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᅮ",
+     "label": "ㅜ",
+     "popup": [
+      "ᅯ",
+      "ᅰ",
+      "ᅱ",
+      "ᆉ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ᅳ",
+     "label": "ㅡ",
+     "popup": [
+      "ᅴ",
+      "ᆖ"
+     ]
+    },
+    {
+     "type": "action",
+     "action": "BACKSPACE",
+     "width": 1.5
+    }
+   ]
+  }
+ ]
+}

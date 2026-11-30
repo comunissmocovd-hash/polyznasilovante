@@ -1,0 +1,293 @@
+{
+ "id": "hebrew",
+ "name": "Hebreo (con niqqud)",
+ "script": "HEBREW",
+ "version": 1,
+ "rows": [
+  {
+   "keys": [
+    {
+     "type": "char",
+     "text": "׳",
+     "popup": [
+      "״",
+      "'",
+      "\"",
+      "־",
+      "֑",
+      "֒",
+      "֓",
+      "֔",
+      "֕",
+      "֖",
+      "֗",
+      "֘",
+      "֙",
+      "֚",
+      "֛",
+      "֜",
+      "֝",
+      "֞",
+      "֟",
+      "֠",
+      "֡",
+      "֢",
+      "֣",
+      "֤",
+      "֥",
+      "֦",
+      "֧",
+      "֨",
+      "֩"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ק",
+     "shifted": "ֽ",
+     "shiftedLabel": "◌ֽ"
+    },
+    {
+     "type": "char",
+     "text": "ר",
+     "shifted": "־",
+     "shiftedLabel": "◌־"
+    },
+    {
+     "type": "char",
+     "text": "א",
+     "shifted": "׀",
+     "shiftedLabel": "◌׀",
+     "popup": [
+      "אַ",
+      "אָ",
+      "אּ",
+      "ﭏ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ט",
+     "shifted": "׆",
+     "shiftedLabel": "◌׆"
+    },
+    {
+     "type": "char",
+     "text": "ו",
+     "shifted": "ׅ",
+     "shiftedLabel": "◌ׅ",
+     "popup": [
+      "וּ",
+      "וֹ",
+      "װ",
+      "ױ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ן"
+    },
+    {
+     "type": "char",
+     "text": "ם"
+    },
+    {
+     "type": "char",
+     "text": "פ",
+     "popup": [
+      "פּ",
+      "פֿ",
+      "ף"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "־",
+     "label": "־",
+     "popup": [
+      "״",
+      "׀",
+      "׆",
+      "׳"
+     ]
+    }
+   ]
+  },
+  {
+   "keys": [
+    {
+     "type": "char",
+     "text": "ש",
+     "shifted": "ְ",
+     "shiftedLabel": "◌ְ",
+     "popup": [
+      "שׁ",
+      "שׂ",
+      "שּׁ",
+      "שּׂ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ד",
+     "shifted": "ֱ",
+     "shiftedLabel": "◌ֱ",
+     "popup": [
+      "דּ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ג",
+     "shifted": "ֲ",
+     "shiftedLabel": "◌ֲ",
+     "popup": [
+      "גּ",
+      "ג׳"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "כ",
+     "shifted": "ֳ",
+     "shiftedLabel": "◌ֳ",
+     "popup": [
+      "כּ",
+      "כֿ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ע",
+     "shifted": "ִ",
+     "shiftedLabel": "◌ִ"
+    },
+    {
+     "type": "char",
+     "text": "י",
+     "shifted": "ֵ",
+     "shiftedLabel": "◌ֵ",
+     "popup": [
+      "יִ",
+      "ײ",
+      "ײַ",
+      "ױ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ח",
+     "shifted": "ֶ",
+     "shiftedLabel": "◌ֶ",
+     "popup": [
+      "ח׳"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ל",
+     "shifted": "ַ",
+     "shiftedLabel": "◌ַ"
+    },
+    {
+     "type": "char",
+     "text": "ך",
+     "shifted": "ָ",
+     "shiftedLabel": "◌ָ"
+    },
+    {
+     "type": "char",
+     "text": "ף",
+     "shifted": "ֹ",
+     "shiftedLabel": "◌ֹ"
+    }
+   ]
+  },
+  {
+   "keys": [
+    {
+     "type": "action",
+     "action": "SHIFT",
+     "width": 1.0,
+     "label": "◌ָ"
+    },
+    {
+     "type": "char",
+     "text": "ז",
+     "shifted": "ֻ",
+     "shiftedLabel": "◌ֻ",
+     "popup": [
+      "ז׳"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ס",
+     "shifted": "ּ",
+     "shiftedLabel": "◌ּ"
+    },
+    {
+     "type": "char",
+     "text": "ב",
+     "shifted": "ׁ",
+     "shiftedLabel": "◌ׁ",
+     "popup": [
+      "בּ",
+      "בֿ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ה",
+     "shifted": "ׂ",
+     "shiftedLabel": "◌ׂ",
+     "popup": [
+      "הּ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "נ",
+     "shifted": "ֿ",
+     "shiftedLabel": "◌ֿ"
+    },
+    {
+     "type": "char",
+     "text": "מ",
+     "shifted": "ׇ",
+     "shiftedLabel": "◌ׇ"
+    },
+    {
+     "type": "char",
+     "text": "צ",
+     "shifted": "ֺ",
+     "shiftedLabel": "◌ֺ",
+     "popup": [
+      "צ׳",
+      "ץ׳"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ת",
+     "shifted": "׃",
+     "shiftedLabel": "◌׃",
+     "popup": [
+      "תּ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ץ",
+     "shifted": "ׄ",
+     "shiftedLabel": "◌ׄ"
+    },
+    {
+     "type": "action",
+     "action": "BACKSPACE",
+     "width": 1.0
+    }
+   ]
+  }
+ ]
+}

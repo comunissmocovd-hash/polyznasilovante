@@ -1,0 +1,272 @@
+{
+  "id": "numbers",
+  "name": "Números",
+  "version": 1,
+  "rows": [
+    {
+      "keys": [
+        {
+          "type": "char",
+          "text": "1",
+          "popup": [
+            "¹",
+            "₁",
+            "½",
+            "⅓",
+            "¼",
+            "⅛"
+          ]
+        },
+        {
+          "type": "char",
+          "text": "2",
+          "popup": [
+            "²",
+            "₂",
+            "⅔"
+          ]
+        },
+        {
+          "type": "char",
+          "text": "3",
+          "popup": [
+            "³",
+            "₃",
+            "¾",
+            "⅜"
+          ]
+        },
+        {
+          "type": "char",
+          "text": "4",
+          "popup": [
+            "⁴",
+            "₄",
+            "⅘"
+          ]
+        },
+        {
+          "type": "char",
+          "text": "5",
+          "popup": [
+            "⁵",
+            "₅",
+            "⅝"
+          ]
+        },
+        {
+          "type": "char",
+          "text": "6",
+          "popup": [
+            "⁶",
+            "₆"
+          ]
+        },
+        {
+          "type": "char",
+          "text": "7",
+          "popup": [
+            "⁷",
+            "₇",
+            "⅞"
+          ]
+        },
+        {
+          "type": "char",
+          "text": "8",
+          "popup": [
+            "⁸",
+            "₈",
+            "∞"
+          ]
+        },
+        {
+          "type": "char",
+          "text": "9",
+          "popup": [
+            "⁹",
+            "₉"
+          ]
+        },
+        {
+          "type": "char",
+          "text": "0",
+          "popup": [
+            "⁰",
+            "₀",
+            "°",
+            "∅"
+          ]
+        }
+      ]
+    },
+    {
+      "keys": [
+        {
+          "type": "char",
+          "text": "@"
+        },
+        {
+          "type": "char",
+          "text": "#",
+          "popup": [
+            "№",
+            "♯"
+          ]
+        },
+        {
+          "type": "char",
+          "text": "€",
+          "popup": [
+            "$",
+            "£",
+            "¥",
+            "₽",
+            "₾",
+            "₪",
+            "₩",
+            "¢",
+            "₹"
+          ]
+        },
+        {
+          "type": "char",
+          "text": "_",
+          "popup": [
+            "‾"
+          ]
+        },
+        {
+          "type": "char",
+          "text": "&",
+          "popup": [
+            "§",
+            "¶"
+          ]
+        },
+        {
+          "type": "char",
+          "text": "-",
+          "popup": [
+            "–",
+            "—",
+            "‐",
+            "−",
+            "±"
+          ]
+        },
+        {
+          "type": "char",
+          "text": "+",
+          "popup": [
+            "±",
+            "∓"
+          ]
+        },
+        {
+          "type": "char",
+          "text": "(",
+          "popup": [
+            "[",
+            "{",
+            "<",
+            "⟨"
+          ]
+        },
+        {
+          "type": "char",
+          "text": ")",
+          "popup": [
+            "]",
+            "}",
+            ">",
+            "⟩"
+          ]
+        },
+        {
+          "type": "char",
+          "text": "/",
+          "popup": [
+            "\\",
+            "|",
+            "÷",
+            "⁄"
+          ]
+        }
+      ]
+    },
+    {
+      "keys": [
+        {
+          "type": "action",
+          "action": "TAB_SYMBOLS",
+          "label": "=\\<",
+          "width": 1.5
+        },
+        {
+          "type": "char",
+          "text": "*",
+          "popup": [
+            "†",
+            "‡",
+            "★",
+            "×"
+          ]
+        },
+        {
+          "type": "char",
+          "text": "\"",
+          "popup": [
+            "“",
+            "”",
+            "„",
+            "«",
+            "»",
+            "″"
+          ]
+        },
+        {
+          "type": "char",
+          "text": "'",
+          "popup": [
+            "‘",
+            "’",
+            "‚",
+            "‹",
+            "›",
+            "′"
+          ]
+        },
+        {
+          "type": "char",
+          "text": ":"
+        },
+        {
+          "type": "char",
+          "text": ";"
+        },
+        {
+          "type": "char",
+          "text": "!",
+          "popup": [
+            "¡",
+            "‼"
+          ]
+        },
+        {
+          "type": "char",
+          "text": "?",
+          "popup": [
+            "¿",
+            "⁇"
+          ]
+        },
+        {
+          "type": "action",
+          "action": "BACKSPACE",
+          "width": 1.5
+        }
+      ]
+    }
+  ]
+}

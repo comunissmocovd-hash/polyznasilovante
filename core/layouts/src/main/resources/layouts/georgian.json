@@ -1,0 +1,328 @@
+{
+ "id": "georgian",
+ "name": "Georgiano (mjedruli · mtavruli · asomtavruli · nuskhuri)",
+ "script": "GEORGIAN",
+ "version": 1,
+ "rows": [
+  {
+   "keys": [
+    {
+     "type": "char",
+     "text": "ქ",
+     "shifted": "Ქ",
+     "popup": [
+      "Ⴕ",
+      "ⴕ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "წ",
+     "shifted": "Წ",
+     "popup": [
+      "ჭ",
+      "Ჭ",
+      "Ⴝ",
+      "ⴝ",
+      "Ⴜ",
+      "ⴜ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ე",
+     "shifted": "Ე",
+     "popup": [
+      "ჱ",
+      "Ⴄ",
+      "ⴄ",
+      "Ⴡ",
+      "ⴡ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "რ",
+     "shifted": "Რ",
+     "popup": [
+      "ღ",
+      "Ღ",
+      "Ⴖ",
+      "ⴖ",
+      "Ⴐ",
+      "ⴐ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ტ",
+     "shifted": "Ტ",
+     "popup": [
+      "თ",
+      "Თ",
+      "Ⴇ",
+      "ⴇ",
+      "Ⴒ",
+      "ⴒ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ყ",
+     "shifted": "Ყ",
+     "popup": [
+      "ჷ",
+      "Ⴗ",
+      "ⴗ",
+      "Ⴧ",
+      "ⴧ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "უ",
+     "shifted": "Უ",
+     "popup": [
+      "ჳ",
+      "Ⴓ",
+      "ⴓ",
+      "Ⴣ",
+      "ⴣ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ი",
+     "shifted": "Ი",
+     "popup": [
+      "ჲ",
+      "Ⴈ",
+      "ⴈ",
+      "Ⴢ",
+      "ⴢ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ო",
+     "shifted": "Ო",
+     "popup": [
+      "ჵ",
+      "Ⴍ",
+      "ⴍ",
+      "Ⴥ",
+      "ⴥ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "პ",
+     "shifted": "Პ",
+     "popup": [
+      "Ⴎ",
+      "ⴎ"
+     ]
+    }
+   ]
+  },
+  {
+   "keys": [
+    {
+     "type": "spacer",
+     "width": 0.5
+    },
+    {
+     "type": "char",
+     "text": "ა",
+     "shifted": "Ა",
+     "popup": [
+      "ჸ",
+      "ჺ",
+      "Ⴀ",
+      "ⴀ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ს",
+     "shifted": "Ს",
+     "popup": [
+      "შ",
+      "Შ",
+      "Ⴘ",
+      "ⴘ",
+      "Ⴑ",
+      "ⴑ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "დ",
+     "shifted": "Დ",
+     "popup": [
+      "Ⴃ",
+      "ⴃ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ფ",
+     "shifted": "Ფ",
+     "popup": [
+      "ჶ",
+      "Ⴔ",
+      "ⴔ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "გ",
+     "shifted": "Გ",
+     "popup": [
+      "ჹ",
+      "Ⴂ",
+      "ⴂ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ჰ",
+     "shifted": "Ჰ",
+     "popup": [
+      "Ⴠ",
+      "ⴠ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ჯ",
+     "shifted": "Ჯ",
+     "popup": [
+      "ჟ",
+      "Ჟ",
+      "Ⴏ",
+      "ⴏ",
+      "Ⴟ",
+      "ⴟ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "კ",
+     "shifted": "Კ",
+     "popup": [
+      "Ⴉ",
+      "ⴉ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ლ",
+     "shifted": "Ლ",
+     "popup": [
+      "Ⴊ",
+      "ⴊ"
+     ]
+    },
+    {
+     "type": "spacer",
+     "width": 0.5
+    }
+   ]
+  },
+  {
+   "keys": [
+    {
+     "type": "action",
+     "action": "SHIFT",
+     "width": 1.5
+    },
+    {
+     "type": "char",
+     "text": "ზ",
+     "shifted": "Ზ",
+     "popup": [
+      "ძ",
+      "Ძ",
+      "Ⴛ",
+      "ⴛ",
+      "Ⴆ",
+      "ⴆ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ხ",
+     "shifted": "Ხ",
+     "popup": [
+      "ჴ",
+      "Ⴞ",
+      "ⴞ",
+      "Ⴤ",
+      "ⴤ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ც",
+     "shifted": "Ც",
+     "popup": [
+      "ჩ",
+      "Ჩ",
+      "Ⴙ",
+      "ⴙ",
+      "Ⴚ",
+      "ⴚ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ვ",
+     "shifted": "Ვ",
+     "popup": [
+      "Ⴅ",
+      "ⴅ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ბ",
+     "shifted": "Ბ",
+     "popup": [
+      "ჾ",
+      "ჿ",
+      "Ⴁ",
+      "ⴁ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ნ",
+     "shifted": "Ნ",
+     "popup": [
+      "ჼ",
+      "ჽ",
+      "Ⴌ",
+      "ⴌ",
+      "Ⴭ",
+      "ⴭ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "მ",
+     "shifted": "Მ",
+     "popup": [
+      "Ⴋ",
+      "ⴋ"
+     ]
+    },
+    {
+     "type": "action",
+     "action": "BACKSPACE",
+     "width": 1.5
+    }
+   ]
+  }
+ ]
+}

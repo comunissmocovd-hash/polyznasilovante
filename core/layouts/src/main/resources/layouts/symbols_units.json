@@ -1,0 +1,365 @@
+{
+ "id": "symbols_units",
+ "name": "Unidades",
+ "version": 1,
+ "rows": [
+  {
+   "keys": [
+    {
+     "type": "char",
+     "text": "°",
+     "popup": [
+      "℃",
+      "℉",
+      "˚"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "′",
+     "popup": [
+      "″",
+      "‴",
+      "⁗"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "%",
+     "popup": [
+      "‰",
+      "‱",
+      "٪"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "µ",
+     "popup": [
+      "μ"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "Ω",
+     "popup": [
+      "℧"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ℓ"
+    },
+    {
+     "type": "char",
+     "text": "№",
+     "popup": [
+      "℅",
+      "℆"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "℮"
+    },
+    {
+     "type": "char",
+     "text": "℃"
+    },
+    {
+     "type": "char",
+     "text": "℉"
+    }
+   ]
+  },
+  {
+   "keys": [
+    {
+     "type": "char",
+     "text": "m",
+     "popup": [
+      "mm",
+      "cm",
+      "dm",
+      "km",
+      "µm",
+      "nm",
+      "Å"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "m²",
+     "popup": [
+      "cm²",
+      "mm²",
+      "km²",
+      "ha"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "m³",
+     "popup": [
+      "cm³",
+      "dm³",
+      "mm³",
+      "L"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "L",
+     "popup": [
+      "mL",
+      "cL",
+      "dL",
+      "hL"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "g",
+     "popup": [
+      "mg",
+      "µg",
+      "kg",
+      "t"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "s",
+     "popup": [
+      "ms",
+      "µs",
+      "ns",
+      "min",
+      "h"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "Hz",
+     "popup": [
+      "kHz",
+      "MHz",
+      "GHz",
+      "THz"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "W",
+     "popup": [
+      "kW",
+      "MW",
+      "Wh",
+      "kWh"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "V",
+     "popup": [
+      "mV",
+      "kV",
+      "A",
+      "mA"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "N",
+     "popup": [
+      "kN",
+      "Pa",
+      "kPa",
+      "MPa",
+      "bar"
+     ]
+    }
+   ]
+  },
+  {
+   "keys": [
+    {
+     "type": "char",
+     "text": "km/h",
+     "popup": [
+      "mph",
+      "kn",
+      "m/s"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "J",
+     "popup": [
+      "kJ",
+      "cal",
+      "kcal",
+      "eV"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "B",
+     "popup": [
+      "KB",
+      "MB",
+      "GB",
+      "TB",
+      "PB",
+      "bit"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "dB",
+     "popup": [
+      "dBm"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "mol",
+     "popup": [
+      "mmol"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "cd",
+     "popup": [
+      "lm",
+      "lx"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "ppm",
+     "popup": [
+      "ppb"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "in",
+     "popup": [
+      "ft",
+      "yd",
+      "mi"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "oz",
+     "popup": [
+      "lb",
+      "st"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "gal",
+     "popup": [
+      "fl oz",
+      "pt",
+      "qt"
+     ]
+    }
+   ]
+  },
+  {
+   "keys": [
+    {
+     "type": "char",
+     "text": "²",
+     "popup": [
+      "³",
+      "⁴",
+      "¹",
+      "⁰"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "⁻¹",
+     "popup": [
+      "⁻²",
+      "⁻³"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "½",
+     "popup": [
+      "⅓",
+      "⅔",
+      "¼",
+      "¾",
+      "⅕",
+      "⅖",
+      "⅗",
+      "⅘",
+      "⅙",
+      "⅚",
+      "⅐",
+      "⅛",
+      "⅜",
+      "⅝",
+      "⅞",
+      "⅑",
+      "⅒",
+      "↉"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "×",
+     "popup": [
+      "·",
+      "⋅"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "/",
+     "popup": [
+      "⁄",
+      "∕"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "±",
+     "popup": [
+      "∓"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "≈",
+     "popup": [
+      "∼",
+      "≃"
+     ]
+    },
+    {
+     "type": "char",
+     "text": "°C",
+     "popup": [
+      "°F",
+      "K"
+     ]
+    },
+    {
+     "type": "action",
+     "action": "BACKSPACE",
+     "width": 2.0
+    }
+   ]
+  }
+ ]
+}

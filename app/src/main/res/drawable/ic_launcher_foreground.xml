@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono provisional: tecla redondeada con el símbolo ⊕ del modo Políglota. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFE0B54A"
+        android:pathData="M38,34h32a6,6 0,0 1,6 6v28a6,6 0,0 1,-6 6h-32a6,6 0,0 1,-6 -6v-28a6,6 0,0 1,6 -6z" />
+    <path android:fillColor="#FF2A0F2E"
+        android:pathData="M54,42a12,12 0,1 1,0 24a12,12 0,1 1,0 -24zM54,45.5a8.5,8.5 0,1 0,0 17a8.5,8.5 0,1 0,0 -17zM52.5,44h3v20h-3zM44,52.5h20v3h-20z" />
+</vector>
